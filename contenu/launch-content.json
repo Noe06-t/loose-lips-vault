@@ -1,0 +1,577 @@
+{
+  "alphabet": {
+    "symbols": [
+      "KEY",
+      "FLAME",
+      "MOON",
+      "MASK",
+      "GEM",
+      "CLOVER",
+      "ROCKET",
+      "CROWN"
+    ],
+    "letters": [
+      "A",
+      "C",
+      "D",
+      "F",
+      "K",
+      "M"
+    ],
+    "digits": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "rules": {
+    "length": 5,
+    "noRepeat": true,
+    "orderMatters": true
+  },
+  "content": [
+    {
+      "id": "launch-01",
+      "day": 1,
+      "category": "unpopular-opinion",
+      "text": "Breakfast food is overrated. I'd take cold leftover pasta at 8am over pancakes any day.",
+      "code": [
+        "C",
+        "A",
+        "KEY",
+        "8",
+        "7"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 2,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-02",
+      "day": 2,
+      "category": "confession",
+      "text": "I've been pronouncing a coworker's name wrong for two years. It's too late to ask now, so I just avoid saying it.",
+      "code": [
+        "M",
+        "7",
+        "A",
+        "C",
+        "CLOVER"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 3,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-03",
+      "day": 3,
+      "category": "unpopular-opinion",
+      "text": "Being early is just as rude as being late. If the invite says 7pm, don't knock at 6:40.",
+      "code": [
+        "FLAME",
+        "KEY",
+        "2",
+        "3",
+        "A"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-04",
+      "day": 4,
+      "category": "confession",
+      "text": "I pretend my phone is about to die to escape long phone calls. My phone has never been below 40%.",
+      "code": [
+        "5",
+        "C",
+        "MASK",
+        "KEY",
+        "ROCKET"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 1,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-05",
+      "day": 5,
+      "category": "unpopular-opinion",
+      "text": "Most movies today would be better if they were 30 minutes shorter.",
+      "code": [
+        "ROCKET",
+        "CLOVER",
+        "GEM",
+        "2",
+        "8"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 0,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-06",
+      "day": 6,
+      "category": "confession",
+      "text": "I still sleep with the stuffed rabbit I've had since I was six. I'm 27.",
+      "code": [
+        "C",
+        "CLOVER",
+        "A",
+        "5",
+        "3"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 2,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-07",
+      "day": 7,
+      "category": "unpopular-opinion",
+      "text": "Voice messages longer than one minute should legally require a written summary.",
+      "code": [
+        "C",
+        "CROWN",
+        "KEY",
+        "K",
+        "A"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 3,
+        "digits": 0
+      }
+    },
+    {
+      "id": "launch-08",
+      "day": 8,
+      "category": "confession",
+      "text": "The cinema employee said 'enjoy your movie' and I answered 'you too'. That was years ago. I still think about it every week.",
+      "code": [
+        "2",
+        "MOON",
+        "ROCKET",
+        "3",
+        "M"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-09",
+      "day": 9,
+      "category": "unpopular-opinion",
+      "text": "The best part of any vacation is the first night back in your own bed.",
+      "code": [
+        "7",
+        "F",
+        "ROCKET",
+        "MASK",
+        "M"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 2,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-10",
+      "day": 10,
+      "category": "confession",
+      "text": "I win arguments in the shower that will never actually happen.",
+      "code": [
+        "8",
+        "C",
+        "D",
+        "9",
+        "GEM"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 2,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-11",
+      "day": 11,
+      "category": "unpopular-opinion",
+      "text": "Rewatching a show you love is a better use of your evening than starting a new one.",
+      "code": [
+        "9",
+        "F",
+        "3",
+        "FLAME",
+        "7"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 1,
+        "digits": 3
+      }
+    },
+    {
+      "id": "launch-12",
+      "day": 12,
+      "category": "confession",
+      "text": "I learned to cook one dish really well and I've served it at every dinner party for five years. Nobody has noticed.",
+      "code": [
+        "ROCKET",
+        "9",
+        "FLAME",
+        "CLOVER",
+        "8"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 0,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-13",
+      "day": 13,
+      "category": "unpopular-opinion",
+      "text": "Open-plan offices were designed by people who have their own office.",
+      "code": [
+        "F",
+        "8",
+        "K",
+        "MASK",
+        "3"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 2,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-14",
+      "day": 14,
+      "category": "confession",
+      "text": "I secretly love it when plans get cancelled, even plans I was excited about.",
+      "code": [
+        "ROCKET",
+        "GEM",
+        "MOON",
+        "D",
+        "3"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 1,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-15",
+      "day": 15,
+      "category": "unpopular-opinion",
+      "text": "Surprise parties are for the people throwing them, not for the person being surprised.",
+      "code": [
+        "9",
+        "8",
+        "D",
+        "2",
+        "K"
+      ],
+      "composition": {
+        "symbols": 0,
+        "letters": 2,
+        "digits": 3
+      }
+    },
+    {
+      "id": "launch-16",
+      "day": 16,
+      "category": "confession",
+      "text": "When I'm alone in an elevator, I pretend I'm starring in a music video.",
+      "code": [
+        "C",
+        "7",
+        "K",
+        "A",
+        "D"
+      ],
+      "composition": {
+        "symbols": 0,
+        "letters": 4,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-17",
+      "day": 17,
+      "category": "unpopular-opinion",
+      "text": "Spoilers don't ruin good stories. If the twist is the only reason to watch, the story wasn't that good.",
+      "code": [
+        "3",
+        "CROWN",
+        "A",
+        "2",
+        "ROCKET"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-18",
+      "day": 18,
+      "category": "confession",
+      "text": "My guests always compliment my houseplant. It's plastic. I water it when people are watching.",
+      "code": [
+        "F",
+        "K",
+        "3",
+        "9",
+        "FLAME"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 2,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-19",
+      "day": 19,
+      "category": "unpopular-opinion",
+      "text": "Waking up at 5am is not a personality trait.",
+      "code": [
+        "CROWN",
+        "7",
+        "MASK",
+        "GEM",
+        "3"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 0,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-20",
+      "day": 20,
+      "category": "confession",
+      "text": "I waved back at someone who was waving at the person behind me, then pretended I was fixing my hair.",
+      "code": [
+        "ROCKET",
+        "9",
+        "5",
+        "KEY",
+        "F"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-21",
+      "day": 21,
+      "category": "unpopular-opinion",
+      "text": "Board games are more fun when nobody reads the full rules before starting.",
+      "code": [
+        "8",
+        "A",
+        "F",
+        "C",
+        "5"
+      ],
+      "composition": {
+        "symbols": 0,
+        "letters": 3,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-22",
+      "day": 22,
+      "category": "confession",
+      "text": "I signed up for a pottery class to make friends. I fell in love with pottery and never spoke to anyone.",
+      "code": [
+        "A",
+        "2",
+        "M",
+        "CLOVER",
+        "MOON"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 2,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-23",
+      "day": 23,
+      "category": "unpopular-opinion",
+      "text": "Sleeping with socks on is superior and I will die on this hill.",
+      "code": [
+        "7",
+        "5",
+        "FLAME",
+        "C",
+        "KEY"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-24",
+      "day": 24,
+      "category": "confession",
+      "text": "My family thinks I'm an amazing cook. I've been reheating takeout in my own pans for every holiday dinner.",
+      "code": [
+        "3",
+        "ROCKET",
+        "K",
+        "8",
+        "KEY"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-25",
+      "day": 25,
+      "category": "unpopular-opinion",
+      "text": "Texting 'k' is not rude. It's efficient.",
+      "code": [
+        "KEY",
+        "7",
+        "C",
+        "A",
+        "F"
+      ],
+      "composition": {
+        "symbols": 1,
+        "letters": 3,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-26",
+      "day": 26,
+      "category": "confession",
+      "text": "I laughed so hard during a serious meeting that I had to pretend I was choking on my water.",
+      "code": [
+        "M",
+        "A",
+        "8",
+        "CROWN",
+        "MASK"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 2,
+        "digits": 1
+      }
+    },
+    {
+      "id": "launch-27",
+      "day": 27,
+      "category": "unpopular-opinion",
+      "text": "Ice in drinks is just a clever way of selling you less drink.",
+      "code": [
+        "M",
+        "F",
+        "D",
+        "8",
+        "3"
+      ],
+      "composition": {
+        "symbols": 0,
+        "letters": 3,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-28",
+      "day": 28,
+      "category": "confession",
+      "text": "I google how to spell words I already know how to spell, just to be sure, several times a day.",
+      "code": [
+        "FLAME",
+        "C",
+        "ROCKET",
+        "CROWN",
+        "A"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 2,
+        "digits": 0
+      }
+    },
+    {
+      "id": "launch-29",
+      "day": 29,
+      "category": "unpopular-opinion",
+      "text": "Group chats need a 'lurker mode' so you can read without anyone expecting a reply.",
+      "code": [
+        "GEM",
+        "CROWN",
+        "3",
+        "M",
+        "2"
+      ],
+      "composition": {
+        "symbols": 2,
+        "letters": 1,
+        "digits": 2
+      }
+    },
+    {
+      "id": "launch-30",
+      "day": 30,
+      "category": "confession",
+      "text": "I've had the same 'temporary' phone wallpaper for six years because I can't decide on a new one.",
+      "code": [
+        "F",
+        "MASK",
+        "MOON",
+        "FLAME",
+        "7"
+      ],
+      "composition": {
+        "symbols": 3,
+        "letters": 1,
+        "digits": 1
+      }
+    }
+  ]
+}

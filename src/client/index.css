@@ -1,0 +1,220 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/chakra-petch-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/chakra-petch-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/chakra-petch-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/orbitron-800.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/inter-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/inter-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/inter-600.woff2') format('woff2');
+}
+
+@theme {
+  --color-bg: #2b0e4a;
+  --color-surface: #5e1a93;
+  --color-brand: #224c25;
+  --color-accent: #b968ff;
+  --color-text: #f5f2fa;
+  --color-neutral: #767873;
+
+  --color-correct: #4ade80;
+  --color-misplaced: #ff9f1c;
+  --color-danger: #ff5a5f;
+  --color-highlight: #facc15;
+
+  --font-display: 'Chakra Petch', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-wordmark: 'Orbitron', system-ui, sans-serif;
+
+  /* Sharp, near-squared corners (not rounded pills) per the Stitch mockup system. */
+  --radius-card: 6px;
+  --radius-control: 2px;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+/*
+ * Every screen (splash.tsx and every screen under game.tsx) renders a single
+ * full-width column into #root with no width cap of its own: fine on a
+ * phone-sized iframe, but it stretches edge-to-edge and looks broken on a
+ * tablet or desktop browser. Capping and centering #root here, in one place,
+ * keeps every screen a comfortable phone-width column on any device without
+ * editing each screen individually; the dark page background still fills the
+ * full viewport on either side.
+ */
+#root {
+  max-width: 30rem;
+  min-height: 100%;
+  margin-inline: auto;
+}
+
+button {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/*
+ * Browsers default a <button> to `cursor: default`, which gives no visual
+ * hint that it's clickable on a desktop browser (explicit request): every
+ * enabled button in the app should show the pointer/hand cursor on hover.
+ */
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+/*
+ * The app's main call-to-action buttons all share the `bg-accent` utility
+ * class (Play, Submit, Approve, leaderboard tabs, ...). A single glow rule
+ * here gives every one of them the same punchy, "alive" look in one place,
+ * instead of repeating a shadow utility on each button individually.
+ */
+button.bg-accent {
+  box-shadow: 0 0 18px rgba(185, 104, 255, 0.5);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-accent) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-accent);
+  border-radius: 999px;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+.animate-shake {
+  animation: shake 300ms ease-in-out;
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 200ms ease-out backwards;
+}
+
+@keyframes victory-shake {
+  0%,
+  100% {
+    transform: scale(1) translate(0, 0);
+  }
+  20% {
+    transform: scale(1.015) translate(-3px, 1px);
+  }
+  40% {
+    transform: scale(1.015) translate(3px, -1px);
+  }
+  60% {
+    transform: scale(1.01) translate(-2px, 1px);
+  }
+  80% {
+    transform: scale(1.01) translate(2px, -1px);
+  }
+}
+
+.animate-victory-shake {
+  animation: victory-shake 500ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
