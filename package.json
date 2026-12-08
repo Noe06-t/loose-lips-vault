@@ -19,12 +19,12 @@
     "node": ">=24.0.0"
   },
   "dependencies": {
-    "@devvit/start": "0.15.6",
-    "@devvit/web": "0.15.6",
+    "@devvit/start": "0.15.7",
+    "@devvit/web": "0.15.7",
     "@hono/node-server": "2.1.6",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
-    "devvit": "0.15.6",
+    "devvit": "0.15.7",
     "hono": "4.13.17",
     "lucide-react": "^1.88.0",
     "react": "19.3.1",
